@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO & Social Meta -->
-    <meta name="description" content="City Geo Survey delivers precision Land Surveying in KSA and remote Civil 3D CAD Drafting for global infrastructure projects.">
-    <meta name="keywords" content="Land Surveying, Civil 3D CAD Drafting, Topographic Survey, KSA Surveyors, City Geo Survey, Riyadh Surveying, Earthwork Calculations, GIS Solutions">
+    <meta name="description" content="City Geo Survey delivers precision Land Surveying in KSA, instrument rental, and remote Civil 3D CAD Drafting for global infrastructure teams.">
+    <meta name="keywords" content="Land Surveying, Civil 3D CAD Drafting, Topographic Survey, KSA Surveyors, City Geo Survey, Riyadh Surveying, Instrument Rental, GIS Solutions">
     <meta name="author" content="City Geo Survey">
     <meta name="theme-color" content="#070E1F">
     <link rel="canonical" href="https://www.citygeosurvey.com/">
 
     <meta property="og:title" content="City Geo Survey | Precision Surveying & Civil 3D Drafting">
-    <meta property="og:description" content="On-Site Land Surveying in KSA and Remote Civil 3D CAD Drafting with engineering-grade accuracy.">
+    <meta property="og:description" content="On-Site Land Surveying in KSA, Survey Instrument Rental, and Remote Civil 3D CAD Drafting.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.citygeosurvey.com/">
 
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "City Geo Survey",
-      "description": "Precision Land Surveying in KSA and remote Civil 3D CAD Drafting services.",
+      "description": "Precision Land Surveying in KSA, instrument rental, and remote Civil 3D CAD Drafting services.",
       "url": "https://www.citygeosurvey.com",
       "telephone": "+966552121617",
       "email": "contact@citygeosurvey.com",
@@ -50,7 +50,7 @@
             --accent: #2563EB;
             --accent-dark: #1D4ED8;
             --accent-cyan: #38BDF8;
-            --border-subtle: rgba(7, 14, 31, 0.08);
+            --border-subtle: rgba(7, 14, 31, 0.09);
 
             --footer-bg: #050A16;
             --footer-surface: rgba(255, 255, 255, 0.06);
@@ -72,7 +72,7 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: calc(var(--header-h) + 16px);
+            scroll-padding-top: calc(var(--header-h) + 18px);
         }
 
         body {
@@ -99,7 +99,7 @@
             inset: 0 0 auto 0;
             height: var(--header-h);
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.9);
+            background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border-subtle);
@@ -127,7 +127,7 @@
             align-items: center;
             gap: 0.65rem;
             text-decoration: none;
-            font-size: 1.22rem;
+            font-size: 1.2rem;
             font-weight: 800;
             letter-spacing: -0.02em;
             color: var(--ink-primary);
@@ -148,7 +148,7 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 2rem;
+            gap: 1.85rem;
         }
 
         .nav-links a:not(.btn-hire) {
@@ -172,7 +172,8 @@
             transition: width 0.25s var(--ease);
         }
 
-        .nav-links a:not(.btn-hire):hover {
+        .nav-links a:not(.btn-hire):hover,
+        .nav-links a:not(.btn-hire):focus-visible {
             color: var(--ink-primary);
         }
 
@@ -181,10 +182,13 @@
         }
 
         .btn-hire {
+            border: 0;
+            cursor: pointer;
+            font-family: inherit;
             text-decoration: none;
             color: #FFFFFF;
             background: linear-gradient(135deg, var(--ink-primary) 0%, #162952 100%);
-            padding: 0.6rem 1.4rem;
+            padding: 0.62rem 1.45rem;
             border-radius: 999px;
             font-weight: 600;
             font-size: 0.9rem;
@@ -209,25 +213,11 @@
             color: var(--ink-primary);
             cursor: pointer;
             place-items: center;
-            transition: background 0.2s ease, border-color 0.2s ease;
         }
 
-        .hamburger:hover {
-            border-color: rgba(37, 99, 235, 0.35);
-            background: #EFF6FF;
-        }
-
-        .hamburger .icon-close {
-            display: none;
-        }
-
-        .hamburger[aria-expanded="true"] .icon-menu {
-            display: none;
-        }
-
-        .hamburger[aria-expanded="true"] .icon-close {
-            display: block;
-        }
+        .hamburger .icon-close { display: none; }
+        .hamburger[aria-expanded="true"] .icon-menu { display: none; }
+        .hamburger[aria-expanded="true"] .icon-close { display: block; }
 
         /* Hero */
         .hero {
@@ -237,7 +227,7 @@
                 radial-gradient(640px 360px at 85% 12%, rgba(37, 99, 235, 0.18), transparent 65%),
                 linear-gradient(180deg, #070E1F 0%, #0D1936 100%);
             color: #FFFFFF;
-            padding: calc(var(--header-h) + 5rem) 1.25rem 5.4rem;
+            padding: calc(var(--header-h) + 4.8rem) 1.25rem 5rem;
             text-align: center;
             overflow: hidden;
         }
@@ -250,8 +240,8 @@
                 linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
             background-size: 48px 48px;
-            -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent 95%);
-            mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent 95%);
+            -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 95%);
+            mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72), transparent 95%);
             pointer-events: none;
         }
 
@@ -272,16 +262,15 @@
             color: #BAE6FD;
             font-size: 0.82rem;
             font-weight: 600;
-            letter-spacing: 0.02em;
-            margin-bottom: 1.4rem;
+            margin-bottom: 1.35rem;
         }
 
         .hero h1 {
-            font-size: clamp(2.35rem, 5.2vw, 4.1rem);
+            font-size: clamp(2.3rem, 5.2vw, 4rem);
             font-weight: 800;
             line-height: 1.09;
             letter-spacing: -0.03em;
-            margin-bottom: 1.35rem;
+            margin-bottom: 1.3rem;
         }
 
         .hero h1 span {
@@ -293,9 +282,9 @@
 
         .hero p {
             max-width: 650px;
-            margin: 0 auto 2.3rem;
+            margin: 0 auto 2.2rem;
             color: #CBD5E1;
-            font-size: clamp(1rem, 1.8vw, 1.16rem);
+            font-size: clamp(1rem, 1.8vw, 1.15rem);
         }
 
         .hero-actions {
@@ -309,6 +298,9 @@
             display: inline-flex;
             align-items: center;
             gap: 0.55rem;
+            border: 0;
+            cursor: pointer;
+            font-family: inherit;
             text-decoration: none;
             color: #FFFFFF;
             background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
@@ -346,7 +338,7 @@
 
         /* Sections */
         .about, .capabilities {
-            padding: 5rem 1.25rem;
+            padding: 4.8rem 1.25rem;
         }
 
         .about {
@@ -360,7 +352,7 @@
 
         .section-header, .about-content {
             max-width: 760px;
-            margin: 0 auto 3rem;
+            margin: 0 auto 2.85rem;
             text-align: center;
         }
 
@@ -371,67 +363,94 @@
             text-transform: uppercase;
             letter-spacing: 0.12em;
             color: var(--accent);
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.55rem;
         }
 
         h2 {
-            font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+            font-size: clamp(1.85rem, 3.5vw, 2.45rem);
             font-weight: 800;
             letter-spacing: -0.025em;
             color: var(--ink-primary);
-            margin-bottom: 0.85rem;
+            margin-bottom: 0.8rem;
         }
 
         .about p, .section-header p {
             color: var(--ink-secondary);
-            font-size: 1.03rem;
+            font-size: 1.02rem;
         }
 
+        /* 3x2 Services Grid */
         .cards-grid {
             max-width: 1200px;
             margin: 0 auto;
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 1.5rem;
+            gap: 1.45rem;
         }
 
         .card {
             background: var(--bg-canvas);
             border: 1px solid var(--border-subtle);
             border-radius: var(--radius-card);
-            padding: 2.15rem 1.75rem;
+            padding: 1.9rem 1.65rem;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
             text-align: left;
-            transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease), background 0.28s var(--ease);
+            transition: transform 0.26s var(--ease), box-shadow 0.26s var(--ease), border-color 0.26s var(--ease), background 0.26s var(--ease);
         }
 
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-4px);
             background: var(--bg-surface);
-            border-color: rgba(37, 99, 235, 0.26);
+            border-color: rgba(37, 99, 235, 0.28);
             box-shadow: var(--shadow-card);
         }
 
         .card-icon {
-            width: 50px;
-            height: 50px;
+            width: 48px;
+            height: 48px;
             border-radius: 13px;
             display: grid;
             place-items: center;
-            background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(56, 189, 248, 0.16));
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(56, 189, 248, 0.18));
             color: var(--accent);
-            margin-bottom: 1.25rem;
+            margin-bottom: 1.15rem;
         }
 
         .card h3 {
-            font-size: 1.2rem;
+            font-size: 1.16rem;
             font-weight: 700;
             color: var(--ink-primary);
-            margin-bottom: 0.6rem;
+            margin-bottom: 0.5rem;
         }
 
         .card p {
             color: var(--ink-secondary);
-            font-size: 0.95rem;
+            font-size: 0.94rem;
+            margin-bottom: 1.25rem;
+            flex: 1;
+        }
+
+        .card-quote-btn {
+            appearance: none;
+            background: transparent;
+            border: 0;
+            padding: 0;
+            color: var(--accent);
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        .card-quote-btn:hover {
+            color: var(--accent-dark);
+            transform: translateX(3px);
         }
 
         /* Footer */
@@ -446,10 +465,10 @@
 
         .footer-container {
             max-width: 1200px;
-            margin: 0 auto 2.8rem;
+            margin: 0 auto 2.75rem;
             display: grid;
-            grid-template-columns: 1.8fr 1fr 1.35fr;
-            gap: 2.8rem;
+            grid-template-columns: 1.75fr 1fr 1.45fr;
+            gap: 2.75rem;
         }
 
         .footer-logo {
@@ -458,16 +477,16 @@
             gap: 0.65rem;
             text-decoration: none;
             color: var(--footer-heading);
-            font-size: 1.28rem;
+            font-size: 1.25rem;
             font-weight: 800;
-            margin-bottom: 0.95rem;
+            margin-bottom: 0.9rem;
         }
 
         .footer-brand p {
             color: var(--footer-ink);
             font-size: 0.94rem;
             max-width: 380px;
-            margin-bottom: 1.4rem;
+            margin-bottom: 1.35rem;
         }
 
         .social-icons {
@@ -497,9 +516,9 @@
 
         .footer-links h4 {
             color: var(--footer-heading);
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             font-weight: 700;
-            letter-spacing: 0.05em;
+            letter-spacing: 0.06em;
             text-transform: uppercase;
             margin-bottom: 1.15rem;
         }
@@ -507,16 +526,17 @@
         .footer-links ul {
             list-style: none;
             display: grid;
-            gap: 0.78rem;
+            gap: 0.8rem;
         }
 
-        .footer-links a {
+        .footer-links a,
+        .footer-location {
             color: var(--footer-ink);
             text-decoration: none;
-            font-size: 0.94rem;
+            font-size: 0.93rem;
             display: inline-flex;
             align-items: center;
-            gap: 0.6rem;
+            gap: 0.55rem;
             transition: color 0.2s ease, transform 0.2s ease;
         }
 
@@ -525,29 +545,176 @@
             transform: translateX(3px);
         }
 
-        .footer-links a svg {
+        .contact-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .copy-btn {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--footer-border);
+            color: #E2E8F0;
+            border-radius: 7px;
+            padding: 0.22rem 0.55rem;
+            font-size: 0.76rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .footer-links svg,
+        .footer-location svg {
             color: var(--accent-cyan);
         }
 
-        .footer-links a .wa-icon {
+        .footer-links .wa-icon {
             color: #25D366;
         }
 
         .footer-bottom {
             max-width: 1200px;
             margin: 0 auto;
-            padding-top: 1.55rem;
+            padding-top: 1.5rem;
             border-top: 1px solid var(--footer-border);
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
             gap: 0.75rem;
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             color: #64748B;
         }
 
+        /* Quick Quote Modal */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(5, 10, 22, 0.72);
+            backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal-backdrop.is-open {
+            display: flex;
+        }
+
+        .modal-card {
+            width: 100%;
+            max-width: 480px;
+            background: var(--bg-surface);
+            color: var(--ink-primary);
+            border-radius: 20px;
+            padding: 1.75rem;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+            position: relative;
+        }
+
+        .modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.45rem;
+        }
+
+        .modal-head h3 {
+            font-size: 1.25rem;
+            font-weight: 800;
+        }
+
+        .modal-close {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-canvas);
+            color: var(--ink-primary);
+            cursor: pointer;
+            display: grid;
+            place-items: center;
+        }
+
+        .modal-sub {
+            color: var(--ink-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .quote-form {
+            display: grid;
+            gap: 0.85rem;
+        }
+
+        .quote-form label {
+            display: grid;
+            gap: 0.32rem;
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: var(--ink-primary);
+        }
+
+        .quote-form input,
+        .quote-form select,
+        .quote-form textarea {
+            width: 100%;
+            border: 1px solid rgba(7, 14, 31, 0.16);
+            border-radius: 10px;
+            padding: 0.7rem 0.85rem;
+            font-family: inherit;
+            font-size: 0.94rem;
+            color: var(--ink-primary);
+            background: var(--bg-canvas);
+        }
+
+        .quote-form textarea {
+            min-height: 82px;
+            resize: vertical;
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 0.65rem;
+            margin-top: 0.35rem;
+        }
+
+        .modal-actions .btn-submit {
+            flex: 1;
+            border: 0;
+            border-radius: 12px;
+            padding: 0.82rem 1rem;
+            background: var(--accent);
+            color: #FFFFFF;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 0.94rem;
+            cursor: pointer;
+        }
+
+        .modal-actions .btn-wa {
+            border-radius: 12px;
+            padding: 0.82rem 1rem;
+            background: #16A34A;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.94rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
         /* Responsive */
-        @media (max-width: 960px) {
+        @media (max-width: 980px) {
             .cards-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
@@ -560,9 +727,7 @@
         }
 
         @media (max-width: 768px) {
-            .hamburger {
-                display: grid;
-            }
+            .hamburger { display: grid; }
 
             .nav-links {
                 position: fixed;
@@ -572,8 +737,8 @@
                 background: var(--bg-surface);
                 flex-direction: column;
                 align-items: stretch;
-                gap: 0.35rem;
-                padding: 1.2rem;
+                gap: 0.3rem;
+                padding: 1.15rem;
                 border-bottom: 1px solid var(--border-subtle);
                 box-shadow: 0 20px 35px -15px rgba(7, 14, 31, 0.22);
                 opacity: 0;
@@ -593,50 +758,20 @@
                 border-radius: 10px;
             }
 
-            .nav-links a:not(.btn-hire)::after {
-                display: none;
-            }
+            .nav-links a:not(.btn-hire)::after { display: none; }
+            .nav-links a:not(.btn-hire):hover { background: var(--bg-canvas); }
+            .btn-hire { text-align: center; margin-top: 0.45rem; padding: 0.82rem 1.25rem; }
 
-            .nav-links a:not(.btn-hire):hover {
-                background: var(--bg-canvas);
-            }
-
-            .btn-hire {
-                text-align: center;
-                margin-top: 0.5rem;
-                padding: 0.82rem 1.25rem;
-            }
-
-            .hero {
-                padding: calc(var(--header-h) + 3.2rem) 1.15rem 3.8rem;
-            }
-
-            .about, .capabilities {
-                padding: 3.6rem 1.15rem;
-            }
-
-            .cards-grid,
-            .footer-container {
-                grid-template-columns: 1fr;
-                gap: 1.25rem;
-            }
-
-            .footer-brand {
-                grid-column: span 1;
-            }
-
-            .footer-bottom {
-                flex-direction: column;
-                text-align: center;
-            }
+            .hero { padding: calc(var(--header-h) + 3.1rem) 1.15rem 3.8rem; }
+            .about, .capabilities { padding: 3.5rem 1.15rem; }
+            .cards-grid, .footer-container { grid-template-columns: 1fr; gap: 1.15rem; }
+            .footer-brand { grid-column: span 1; }
+            .footer-bottom { flex-direction: column; text-align: center; }
         }
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-            *, *::before, *::after {
-                transition: none !important;
-                animation: none !important;
-            }
+            *, *::before, *::after { transition: none !important; animation: none !important; }
         }
     </style>
 </head>
@@ -659,9 +794,9 @@
             <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
-                <a href="#capabilities">Capabilities</a>
+                <a href="#capabilities">Services</a>
                 <a href="#contact">Contact</a>
-                <a href="#contact" class="btn-hire">Hire Us</a>
+                <button type="button" class="btn-hire" data-open-quote="General Inquiry">Hire Us</button>
             </div>
         </nav>
     </header>
@@ -674,13 +809,13 @@
                     KSA Field Surveying &amp; Remote Civil 3D
                 </div>
                 <h1>Engineering Accuracy.<br><span>Infinite Scale.</span></h1>
-                <p>Delivering world-class On-Site Land Surveying in KSA and cutting-edge Remote Civil 3D CAD Drafting for global infrastructure pioneers.</p>
+                <p>Precision on-site land surveying across Saudi Arabia, calibrated survey instrument rentals, and remote Civil 3D CAD drafting for infrastructure teams.</p>
                 <div class="hero-actions">
-                    <a href="#contact" class="btn-main">
+                    <button type="button" class="btn-main" data-open-quote="Topographic & Site Survey">
                         Start Your Project
                         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </a>
-                    <a href="#capabilities" class="btn-ghost">Explore Capabilities</a>
+                    </button>
+                    <a href="#capabilities" class="btn-ghost">Explore Services</a>
                 </div>
             </div>
         </section>
@@ -689,38 +824,70 @@
             <div class="about-content">
                 <span class="eyebrow">Who We Are</span>
                 <h2>About City Geo Survey</h2>
-                <p>We provide high-precision land surveying services across Saudi Arabia alongside remote Civil 3D engineering and drafting solutions for clients worldwide. Our focus is delivering top-tier technical accuracy, clear documentation, and seamless geospatial coordination.</p>
+                <p>We support contractors, consultants, and developers across Saudi Arabia with dependable field surveying and equipment rentals, paired with fast remote Civil 3D drafting and data processing for global clients.</p>
             </div>
         </section>
 
         <section id="capabilities" class="capabilities">
             <div class="section-header">
                 <span class="eyebrow">Core Services</span>
-                <h2>Our Capabilities</h2>
-                <p>Pioneering spatial solutions for the modern built environment.</p>
+                <h2>Survey &amp; Geospatial Services</h2>
+                <p>Field-tested accuracy from site control and corridors to CAD deliverables and rentals.</p>
             </div>
 
             <div class="cards-grid">
                 <article class="card">
                     <div class="card-icon" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5M19.1 4.9C23 8.8 23 15.1 19.1 19M12 12h.01"/></svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
                     </div>
-                    <h3>Topographic Intelligence</h3>
-                    <p>Sub-millimeter accuracy using advanced GNSS and total stations, creating dependable digital twins of physical landscapes on-site.</p>
+                    <h3>Topographic &amp; Site Survey</h3>
+                    <p>High-precision site and elevation mapping with GNSS and total stations for accurate terrain models and plot layouts.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Topographic & Site Survey">Request Quote &rarr;</button>
                 </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l6-6 4 4 8-8"/><circle cx="3" cy="18" r="2"/><circle cx="21" cy="8" r="2"/></svg>
+                    </div>
+                    <h3>Route &amp; Corridor Survey</h3>
+                    <p>Alignment surveys, longitudinal profiles, and cross-sections for highways, pipelines, transmission lines, and utility corridors.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Route & Corridor Survey">Request Quote &rarr;</button>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L9 4h6l5 16"/><path d="M12 4v16"/><path d="M6.5 12h11"/></svg>
+                    </div>
+                    <h3>Road &amp; Infrastructure Survey</h3>
+                    <p>Control networks, setting-out, grading checks, and civil verification for roadways, bridges, drainage, and municipal works.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Road & Infrastructure Survey">Request Quote &rarr;</button>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h6"/></svg>
+                    </div>
+                    <h3>Building &amp; As-Built Survey</h3>
+                    <p>Grid staking, verticality checks, slab elevations, and verified as-built documentation for commercial and residential units.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Building & As-Built Survey">Request Quote &rarr;</button>
+                </article>
+
                 <article class="card">
                     <div class="card-icon" aria-hidden="true">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L4 21M12 3l8 18M6.5 15h11"/><circle cx="12" cy="5" r="2"/></svg>
                     </div>
-                    <h3>Civil 3D Engineering</h3>
-                    <p>Transforming raw point data into dynamic contour networks, corridor models, and exact volumetric earthwork calculations remotely.</p>
+                    <h3>Survey Data Processing &amp; CAD</h3>
+                    <p>Raw point cleanup, Civil 3D surfaces, cut/fill earthwork volumes, contour sheets, and scaled DWG deliverables.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Survey Data Processing & CAD">Request Quote &rarr;</button>
                 </article>
+
                 <article class="card">
                     <div class="card-icon" aria-hidden="true">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9M19.1 4.9C23 8.8 23 15.1 19.1 19"/><circle cx="12" cy="12" r="3"/><path d="M12 15v6M8 21h8"/></svg>
                     </div>
-                    <h3>Global GIS Solutions</h3>
-                    <p>Seamless coordinate transformations and DEM processing, linking your local topography to global geographic systems.</p>
+                    <h3>Survey Instrument Rental</h3>
+                    <p>Calibrated GNSS receivers, total stations, prisms, and tripods for flexible short- or long-term KSA field deployments.</p>
+                    <button type="button" class="card-quote-btn" data-open-quote="Survey Instrument Rental">Request Quote &rarr;</button>
                 </article>
             </div>
         </section>
@@ -735,7 +902,7 @@
                     </span>
                     <span>City Geo Survey</span>
                 </a>
-                <p>Architecting the future with absolute spatial precision and remote engineering excellence across KSA &amp; Worldwide.</p>
+                <p>Field surveying, equipment rentals, and remote Civil 3D engineering across KSA and international markets.</p>
                 <div class="social-icons" aria-label="Social Media Links">
                     <a href="https://linkedin.com/company/CityGeoSurvey" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.17 8.22C14.37 8.22 13.48 9.21 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>
@@ -760,7 +927,7 @@
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About Us</a></li>
-                    <li><a href="#capabilities">Capabilities</a></li>
+                    <li><a href="#capabilities">Services</a></li>
                     <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </div>
@@ -768,11 +935,12 @@
             <div class="footer-links">
                 <h4>Network</h4>
                 <ul>
-                    <li>
+                    <li class="contact-row">
                         <a href="mailto:contact@citygeosurvey.com">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
                             contact@citygeosurvey.com
                         </a>
+                        <button type="button" class="copy-btn" data-copy="contact@citygeosurvey.com">Copy</button>
                     </li>
                     <li>
                         <a href="https://wa.me/966552121617" target="_blank" rel="noopener noreferrer">
@@ -780,11 +948,9 @@
                             +966 55 212 1617
                         </a>
                     </li>
-                    <li>
-                        <a href="#contact">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            Riyadh, KSA
-                        </a>
+                    <li class="footer-location">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Riyadh, KSA
                     </li>
                 </ul>
             </div>
@@ -796,16 +962,87 @@
         </div>
     </footer>
 
+    <!-- Quick Quote Modal -->
+    <div class="modal-backdrop" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+        <div class="modal-card">
+            <div class="modal-head">
+                <h3 id="quoteTitle">Quick Project Quote</h3>
+                <button type="button" class="modal-close" id="closeQuoteModal" aria-label="Close Quote Modal">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+            </div>
+            <p class="modal-sub">Share your scope and send directly via email client or WhatsApp.</p>
+            <form class="quote-form" id="quoteForm">
+                <label>
+                    Service
+                    <select name="service" id="quoteService">
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Topographic & Site Survey">Topographic &amp; Site Survey</option>
+                        <option value="Route & Corridor Survey">Route &amp; Corridor Survey</option>
+                        <option value="Road & Infrastructure Survey">Road &amp; Infrastructure Survey</option>
+                        <option value="Building & As-Built Survey">Building &amp; As-Built Survey</option>
+                        <option value="Survey Data Processing & CAD">Survey Data Processing &amp; CAD</option>
+                        <option value="Survey Instrument Rental">Survey Instrument Rental</option>
+                    </select>
+                </label>
+                <label>
+                    Your Name
+                    <input type="text" name="name" required placeholder="Eng. Tariq">
+                </label>
+                <label>
+                    City / Location
+                    <input type="text" name="city" placeholder="Riyadh / Jeddah / Remote">
+                </label>
+                <label>
+                    Project Notes
+                    <textarea name="notes" placeholder="Site area, deliverables (DWG/DEM/Contours), or rental duration..."></textarea>
+                </label>
+                <div class="modal-actions">
+                    <button type="submit" class="btn-submit">Send via Email</button>
+                    <a class="btn-wa" id="quoteWhatsApp" href="https://wa.me/966552121617" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
     <script>
         (() => {
             const header = document.getElementById('siteHeader');
             const hamburger = document.querySelector('.hamburger');
             const navLinks = document.getElementById('navLinks');
+            const modal = document.getElementById('quoteModal');
+            const closeBtn = document.getElementById('closeQuoteModal');
+            const quoteForm = document.getElementById('quoteForm');
+            const serviceSelect = document.getElementById('quoteService');
+            const waLink = document.getElementById('quoteWhatsApp');
 
             const setMenuState = (open) => {
                 navLinks?.classList.toggle('active', open);
                 hamburger?.setAttribute('aria-expanded', String(open));
             };
+
+            const syncWhatsApp = () => {
+                const data = new FormData(quoteForm);
+                const text = [
+                    'Hello City Geo Survey,',
+                    `Service: ${data.get('service') || ''}`,
+                    `Name: ${data.get('name') || ''}`,
+                    `City: ${data.get('city') || ''}`,
+                    `Notes: ${data.get('notes') || ''}`
+                ].join('\n');
+                waLink.href = `https://wa.me/966552121617?text=${encodeURIComponent(text)}`;
+            };
+
+            const openModal = (service) => {
+                setMenuState(false);
+                if (service && [...serviceSelect.options].some((o) => o.value === service)) {
+                    serviceSelect.value = service;
+                }
+                syncWhatsApp();
+                modal.classList.add('is-open');
+            };
+
+            const closeModal = () => modal.classList.remove('is-open');
 
             hamburger?.addEventListener('click', (e) => {
                 e.stopPropagation();
@@ -816,6 +1053,40 @@
                 link.addEventListener('click', () => setMenuState(false));
             });
 
+            document.querySelectorAll('[data-open-quote]').forEach((btn) => {
+                btn.addEventListener('click', () => openModal(btn.getAttribute('data-open-quote')));
+            });
+
+            closeBtn?.addEventListener('click', closeModal);
+            modal?.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal();
+            });
+
+            quoteForm?.addEventListener('input', syncWhatsApp);
+            quoteForm?.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const data = new FormData(quoteForm);
+                const subject = encodeURIComponent(`Quote Request: ${data.get('service')}`);
+                const body = encodeURIComponent(
+                    `Name: ${data.get('name')}\nService: ${data.get('service')}\nCity: ${data.get('city')}\nNotes: ${data.get('notes')}`
+                );
+                window.location.href = `mailto:contact@citygeosurvey.com?subject=${subject}&body=${body}`;
+            });
+
+            document.querySelectorAll('[data-copy]').forEach((btn) => {
+                btn.addEventListener('click', async () => {
+                    const text = btn.getAttribute('data-copy');
+                    try {
+                        await navigator.clipboard.writeText(text);
+                        const prev = btn.textContent;
+                        btn.textContent = 'Copied';
+                        setTimeout(() => { btn.textContent = prev; }, 1600);
+                    } catch {
+                        btn.textContent = text;
+                    }
+                });
+            });
+
             document.addEventListener('click', (e) => {
                 if (navLinks?.classList.contains('active') && !header?.contains(e.target)) {
                     setMenuState(false);
@@ -823,7 +1094,10 @@
             });
 
             document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') setMenuState(false);
+                if (e.key === 'Escape') {
+                    setMenuState(false);
+                    closeModal();
+                }
             });
 
             window.addEventListener('scroll', () => {
