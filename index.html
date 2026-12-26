@@ -428,29 +428,6 @@
         .card p {
             color: var(--ink-secondary);
             font-size: 0.94rem;
-            margin-bottom: 1.25rem;
-            flex: 1;
-        }
-
-        .card-quote-btn {
-            appearance: none;
-            background: transparent;
-            border: 0;
-            padding: 0;
-            color: var(--accent);
-            font-family: inherit;
-            font-size: 0.88rem;
-            font-weight: 700;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            transition: color 0.2s ease, transform 0.2s ease;
-        }
-
-        .card-quote-btn:hover {
-            color: var(--accent-dark);
-            transform: translateX(3px);
         }
 
         /* Footer */
@@ -779,7 +756,7 @@
 
     <header class="site-header" id="siteHeader">
         <nav class="nav-container" aria-label="Primary Navigation">
-            <a href="#home" class="logo">
+            <a href="#home" class="logo" data-scroll-target="home">
                 <span class="logo-mark" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
                 </span>
@@ -792,10 +769,10 @@
             </button>
 
             <div class="nav-links" id="navLinks">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#capabilities">Services</a>
-                <a href="#contact">Contact</a>
+                <a href="#home" data-scroll-target="home">Home</a>
+                <a href="#about" data-scroll-target="about">About</a>
+                <a href="#capabilities" data-scroll-target="capabilities">Services</a>
+                <a href="#contact" data-scroll-target="contact">Contact</a>
                 <button type="button" class="btn-hire" data-open-quote="General Inquiry">Hire Us</button>
             </div>
         </nav>
@@ -815,7 +792,7 @@
                         Start Your Project
                         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </button>
-                    <a href="#capabilities" class="btn-ghost">Explore Services</a>
+                    <a href="#capabilities" class="btn-ghost" data-scroll-target="capabilities">Explore Services</a>
                 </div>
             </div>
         </section>
@@ -842,7 +819,6 @@
                     </div>
                     <h3>Topographic &amp; Site Survey</h3>
                     <p>High-precision site and elevation mapping with GNSS and total stations for accurate terrain models and plot layouts.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Topographic & Site Survey">Request Quote &rarr;</button>
                 </article>
 
                 <article class="card">
@@ -851,7 +827,6 @@
                     </div>
                     <h3>Route &amp; Corridor Survey</h3>
                     <p>Alignment surveys, longitudinal profiles, and cross-sections for highways, pipelines, transmission lines, and utility corridors.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Route & Corridor Survey">Request Quote &rarr;</button>
                 </article>
 
                 <article class="card">
@@ -860,7 +835,6 @@
                     </div>
                     <h3>Road &amp; Infrastructure Survey</h3>
                     <p>Control networks, setting-out, grading checks, and civil verification for roadways, bridges, drainage, and municipal works.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Road & Infrastructure Survey">Request Quote &rarr;</button>
                 </article>
 
                 <article class="card">
@@ -869,7 +843,6 @@
                     </div>
                     <h3>Building &amp; As-Built Survey</h3>
                     <p>Grid staking, verticality checks, slab elevations, and verified as-built documentation for commercial and residential units.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Building & As-Built Survey">Request Quote &rarr;</button>
                 </article>
 
                 <article class="card">
@@ -878,7 +851,6 @@
                     </div>
                     <h3>Survey Data Processing &amp; CAD</h3>
                     <p>Raw point cleanup, Civil 3D surfaces, cut/fill earthwork volumes, contour sheets, and scaled DWG deliverables.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Survey Data Processing & CAD">Request Quote &rarr;</button>
                 </article>
 
                 <article class="card">
@@ -887,7 +859,6 @@
                     </div>
                     <h3>Survey Instrument Rental</h3>
                     <p>Calibrated GNSS receivers, total stations, prisms, and tripods for flexible short- or long-term KSA field deployments.</p>
-                    <button type="button" class="card-quote-btn" data-open-quote="Survey Instrument Rental">Request Quote &rarr;</button>
                 </article>
             </div>
         </section>
@@ -896,7 +867,7 @@
     <footer id="contact" class="site-footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <a href="#home" class="footer-logo">
+                <a href="#home" class="footer-logo" data-scroll-target="home">
                     <span class="logo-mark" aria-hidden="true">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
                     </span>
@@ -925,10 +896,10 @@
             <div class="footer-links">
                 <h4>Index</h4>
                 <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#capabilities">Services</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#home" data-scroll-target="home">Home</a></li>
+                    <li><a href="#about" data-scroll-target="about">About Us</a></li>
+                    <li><a href="#capabilities" data-scroll-target="capabilities">Services</a></li>
+                    <li><a href="#contact" data-scroll-target="contact">Contact Us</a></li>
                 </ul>
             </div>
 
@@ -1021,6 +992,16 @@
                 hamburger?.setAttribute('aria-expanded', String(open));
             };
 
+            const scrollToSection = (id) => {
+                const target = document.getElementById(id);
+                if (!target) return;
+                const y = target.getBoundingClientRect().top + window.scrollY - (header?.offsetHeight || 72) - 12;
+                window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+                if (window.location.hash) {
+                    history.replaceState(null, '', window.location.pathname + window.location.search);
+                }
+            };
+
             const syncWhatsApp = () => {
                 const data = new FormData(quoteForm);
                 const text = [
@@ -1044,13 +1025,17 @@
 
             const closeModal = () => modal.classList.remove('is-open');
 
+            document.querySelectorAll('[data-scroll-target]').forEach((link) => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    setMenuState(false);
+                    scrollToSection(link.getAttribute('data-scroll-target'));
+                });
+            });
+
             hamburger?.addEventListener('click', (e) => {
                 e.stopPropagation();
                 setMenuState(!navLinks?.classList.contains('active'));
-            });
-
-            navLinks?.querySelectorAll('a').forEach((link) => {
-                link.addEventListener('click', () => setMenuState(false));
             });
 
             document.querySelectorAll('[data-open-quote]').forEach((btn) => {
